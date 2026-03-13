@@ -1,0 +1,46 @@
+=== RATING ===
+Original: 4.2  Upgraded: 4.5
+
+NAME: LOGISTICS OPERATIONS INPLANT
+CONTACT: ['giribabu.thokala@gmail.com', '9710415626', 'Tiruvallur | INDIA']
+
+SUMMARY (9 items):
+  procurement, and production planning.
+  • Expert in Supply Chain Optimization, including order management, vendor coordination, warehouse op...
+  • Strong SAP S4 HANA Expertise , utilizing MM , SD & WM  modules for parts order management, procure...
+  • Project Management & Process Improvement , driving cost -saving initiatives, enhancing operational...
+  • Strategic Vendor Management , ensuring timely procurement, contract negotiations, RFQ processing, ...
+  • Warehouse & Operations Management , focusing on manpower  & MHE planning, packaging trials, logist...
+  • Compliance & Quality Assurance , ensuring adherence to IATF, ISO, and inventory audit standards wh...
+  • Effective Stakeholder Communication , collaborating with internal and external teams, including fi...
+  • Data-Driven Decision Making , leveraging KPI tracking, MIS reporting, and analytics for continuous...
+
+EXPERIENCE (4 companies):
+  [Daimler India Commercial Vehicles | Oragadam] | Team Lead (Supplier Management and Logistics) | December 2014
+    6 bullet points
+    - • Supplier & Vendor Management: Customer order processing, vendor coordination, and contra...
+    - • Order & Logistics Operations:  Manage inbound and outbound logistics using SAP S4 Hana (...
+
+  [Ashok Leyland Limited | Ennore, Chennai] | Deputy Manager (PPC/Stores & Inbound logistics) | January 2007 –
+    6 bullet points
+    - • Production Planning & Control (PPC): Aligned aggregate requirements with the Master Prod...
+    - • Inventory & Supply Chain Management: Monitored critical components, managed WIP, and ens...
+
+  [Technical Stampings Automotive Limited] | (Formerly JBM-Sungwoo Limited) |Irrungattukottai | June 2003
+    5 bullet points
+    - Assistant Engineer (Customer Co-Ordination Team)
+    - • Production & Planning:  Managed production scheduling, logistics planning, and JIT suppl...
+
+  [Multi-Arc India Limited | Gummidipoondi] | Plant Supervisor (Supervising Planning, Production, Maintenance, Quality & | June 2000
+    5 bullet points
+    - dispatch functions)
+    - • Production & Planning: Scheduled production based on sales forecasts, coordinated with t...
+
+COMPETENCIES (12): ['ERP & Technology: Proficient in', 'SAP S4 Hana (WM, MM, SD modules), MS Office', 'Supply Chain & Logistics: Order management, warehouse & logistics operations, in-plant logistics, 3PL management, supplier partner management &', 'S&OP', 'Operations & Planning: Business forecasting, sales & revenue steering, production planning & control, and export planning & operations']
+EDUCATION: ['• Diploma Mechanical Engineering,', 'First Class with Honors', 'from Sri Nallalaghu Polytechnic,', 'Department of Technical Education']
+CERTIFICATIONS: []
+ACHIEVEMENTS: []
+CAREER HIGHLIGHTS: ['Proven track record of delivering results and improving business processes', 'Strong leadership and cross-functional team management capabilities', 'Committed to professional excellence and continuous improvement']
+SOFT SKILLS: ['Time Management', 'Decision Making', 'Critical Thinking', 'Team Leadership', 'Effective Communication', 'Delegation']
+
+NO BSNL: True

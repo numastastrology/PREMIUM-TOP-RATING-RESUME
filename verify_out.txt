@@ -1,0 +1,62 @@
+﻿============================================================
+NAME: C. HEMALATHA
+
+CONTACT (4 items):
+  - Tamilnadu Telecom Circle
+  - hemalathachinnaraj1@gmail.com
+  - 9486100153
+  - Location: Tamilnadu Telecom Circle
+
+SUMMARY (5 points):
+  - Telecom Engineer with 22+ years of leadership experience in Network Operations a...
+  - Proven track record of executing large-scale national infrastructure projects in...
+  - Expert in Enterprise Business acquisition and execution, delivering high-value s...
+  - Highly skilled in advanced telecom technologies with Cisco Certifications (CCNA/...
+  - Adept at leading cross-functional teams and managing complex infrastructure acro...
+
+CORE COMPETENCIES (5 items):
+  - Cisco Certified Network Associate (CCNA)
+  - Cisco Certified Network Professional (CCNP - Routing)
+  - 5G Certification, NTIPRIT, Ghaziabad
+  - 4G Technology Training, BSNL Training Centre
+  - ________________________________________
+
+EXPERIENCE POINTS (7 items):
+  - Mobile Project Execution (10 Years)
+  - Enterprise Business Vertical (10 Years)
+  - Executed USOF 4G Saturation Project for Tamilnadu Telecom Circle
+  - Planning and execution of 4G Phase IX.2 network in BSNL
+  - Led All India MPLS project execution (UIIC, LVB, Ramaco Systems MPLS networks)
+  - Implemented call center solutions, vanity numbers, and PRI for enterprise client
+  - ________________________________________
+
+EDUCATION (5 items):
+  - <b>Bachelor of Engineering (B.E.)</b>
+  - Arunai Engineering College
+  - (1998)
+  - <i>Specialization: Electrical & Electronics</i>
+  - <i>Remarks: Passed with Distinction</i>
+
+ACHIEVEMENTS (5 items):
+  - Successfully commissioned 244 sites in the USOF 4G Saturation Project for Tamil 
+  - Led All India MPLS rollout for UIIC, Lakshmi Vilas Bank, and Ramco Systems.
+  - Passed Bachelor of Engineering (B.E.) with Distinction from Arunai Engineering C
+  - Achieved Cisco CCNA and CCNP (Routing) certifications for network excellence.
+  - Involved in key ISO Audits for Enterprise Business vertical ensuring process com
+
+CAREER HIGHLIGHTS (5 items):
+  - 22+ years of expertise in Telecom Network Operations & Project Management
+  - Expert Lead for 4G Saturation & MPLS Network Rollouts
+  - Dual Cisco Certified Professional (CCNA, CCNP)
+  - Strategic Leader in Enterprise Business & Consumer Mobility
+  - Distinction Graduate in Electrical & Electronics Engineering
+
+============================================================
+REGRESSION CHECKS:
+  Email present: PASS
+  Phone present: PASS
+  No company name in bullets: PASS
+  No 'Designation:' in bullets: PASS
+  No 'Period:' in bullets: PASS
+  Core Competencies populated: PASS
+  Full 5-point summary: PASS
